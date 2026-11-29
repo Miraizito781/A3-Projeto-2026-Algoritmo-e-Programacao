@@ -1,0 +1,7 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {"name": "Jogar (janela)", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/jogar.py", "cwd": "${workspaceFolder}"},
+        {"name": "Jogar (terminal)", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/FFI.py", "cwd": "${workspaceFolder}", "console": "integratedTerminal"}
+    ]
+}

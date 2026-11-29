@@ -635,4 +635,6 @@ def main():
             executando = False
 
 
-main()
+### - Só abre o menu do terminal quando este arquivo é executado direto. Assim a versão com janela consegue usar as funções daqui.
+if __name__ == "__main__":
+    main()
