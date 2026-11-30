@@ -1,6 +1,6 @@
 # Football Frontier Internacional
 # RPG de futebol em turnos desenvolvido em Python, utilizando conceitos simples
-# e mecânicas previsíveis e temática vagamente baseada na animação televisiva Inazuma Eleven.
+# e mecânicas previsíveis e temática de futebol.
 # Discentes Integrantes: Marcelo, Leônidas e Ewerton.
 # Professores Orientadores: Arthur e André.
 # Para fins de comunicação clara, os comentários do código estarão sinalizados com "###" quando for para
