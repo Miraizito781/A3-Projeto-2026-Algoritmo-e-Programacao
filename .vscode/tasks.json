@@ -1,0 +1,8 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {"label": "Instalar dependências", "type": "shell", "command": "python -m pip install -r requirements-dev.txt"},
+        {"label": "Rodar testes", "type": "shell", "command": "python -m pytest -q", "group": "test"},
+        {"label": "Gerar executável", "type": "shell", "command": "python scripts/compilar.py", "group": "build"}
+    ]
+}

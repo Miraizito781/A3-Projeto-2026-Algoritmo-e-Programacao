@@ -1,0 +1,39 @@
+Teste feito em 29/11/2026 19:15 no Windows, com Python 3.13.7.
+
+ANTES (FFI.py original da main, commit ad0cca1): python -c "import FFI"
+------------------------------------------------------------
+
+====== FOOTBALL FRONTIER INTERNACIONAL ======
+1 - Criar personagem
+2 - Sair
+Escolha uma opção: Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import FFI
+  File "FFI.py", line 638, in <module>
+    main()
+    ~~~~^^
+  File "FFI.py", line 600, in main
+    escolha = ler_opcao("Escolha uma opção: ", numeros_validos)
+              ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "FFI.py", line 33, in ler_opcao
+    opcao = input(mensagem).strip()
+            ~~~~~^^^^^^^^^^
+EOFError: EOF when reading a line
+
+DEPOIS (FFI.py com o if __name__ == "__main__"): python -c "import FFI"
+------------------------------------------------------------
+Importou sem abrir o menu. Rivais da Copa Regional: ['Zagueiro adversário', 'Goleiro', 'Capitão do time rival']
+
+Diferença no FFI.py (git diff):
+diff --git a/FFI.py b/FFI.py
+index cc8edda..29188c9 100644
+--- a/FFI.py
++++ b/FFI.py
+@@ -635,4 +635,6 @@ def main():
+             executando = False
+ 
+ 
+-main()
++### - Só abre o menu do terminal quando este arquivo é executado direto. Assim a versão com janela consegue usar as funções daqui.
++if __name__ == "__main__":
++    main()
