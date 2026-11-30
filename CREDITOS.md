@@ -31,6 +31,7 @@ Referências que usamos para aprender pixel art (só para estudar, nada foi copi
 
 ## Ferramentas
 
+- VS CODE: https://code.visualstudio.com
 - Python: https://www.python.org
 - pygame-ce (janela, imagens e sons): https://pyga.me
 - PyInstaller (gera o `.exe`): https://pyinstaller.org
