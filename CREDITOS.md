@@ -21,7 +21,7 @@ Alguns efeitos foram cortados para ficarem curtos e as músicas foram convertida
 
 ## Desenhos
 
-Os personagens são pixel art feita para este jogo, em camadas. As imagens que o jogo usa estão em `assets/sprites/` e os arquivos editáveis em `sprites/`, que abrem no Piskel: https://www.piskelapp.com
+Os personagens são pixel art feita para este jogo, em camadas. As imagens são PNG e ficam em `assets/sprites/`; dá pra abrir e editar no Piskel: https://www.piskelapp.com
 
 Referências que usamos para aprender pixel art (só para estudar, nada foi copiado):
 
